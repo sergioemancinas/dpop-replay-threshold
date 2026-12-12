@@ -8,7 +8,7 @@ COPY src ./src
 # changes.
 RUN mvn -q -B package
 
-FROM eclipse-temurin:21-jre@sha256:ff92a063dac03a29fca3987bcfc66aa5f17769542df802bbf7d2ebaba4df8ebe
+FROM eclipse-temurin:25-jre@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a
 WORKDIR /app
 COPY --from=build /build/target/xfcc-resource-server-1.0.0.jar app.jar
 # Nothing here needs root.
